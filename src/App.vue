@@ -6,7 +6,7 @@
       <!-- HEADER -->
       <header class="text-center mb-10">
         <span class="inline-block bg-brand text-black text-xs font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-5">
-          Vue 3 · Tailwind · LocalStorage
+          Kuningizni biz  bilan tartiblang
         </span>
         <h1 class="font-display font-black gradient-text text-5xl sm:text-6xl tracking-tight leading-none mb-3">
           Vazifalarim
